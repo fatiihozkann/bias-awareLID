@@ -1,0 +1,11 @@
+r_lib/
+.DS_Store
+*.o
+*.so
+*.aux
+*.log
+*.out
+*.zip
+*.sav
+Impact.csv
+checkpoints*/

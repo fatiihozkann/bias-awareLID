@@ -1,0 +1,5 @@
+"dataset","split_type","shared_schools","total_schools","n_disc","n_hold"
+"VNM","student_50_50",177,178,2949,2952
+"VNM","school_disjoint_50_50",0,178,3100,2801
+"MC4_bal","student_50_50",849,919,8000,8000
+"MC4_bal","school_disjoint_50_50",0,919,7987,8013

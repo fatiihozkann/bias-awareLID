@@ -4,7 +4,7 @@ suppressPackageStartupMessages({
 })
 
 prepare_timss_bootstrap_data <- function(
-  data_file = "~/Downloads/bsgusam7.sav",
+  data_file = file.path(resolve_data_dir(), "bsgusam7.sav"),
   sampling_seed = 2025L
 ) {
   items <- paste0(

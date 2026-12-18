@@ -1,0 +1,5 @@
+"dataset","model","n_groups","gs_mag20","cons_mag20","gs_mag10","cons_mag10","gs_zfdr","cons_zfdr","gs_pairs_mag20","cons_pairs_mag20"
+"VNM","1F",6,1,0,6,1,19,5,"ST267Q04JA--ST267Q08JA",""
+"VNM","Bifactor_Neg",6,0,0,5,0,18,3,"",""
+"MC4_bal","1F",4,0,1,9,1,10,18,"","ST267Q04JA--ST267Q08JA"
+"MC4_bal","Bifactor_Neg",4,0,0,5,0,15,12,"",""

@@ -1,21 +1,25 @@
 Package: biasawareLID
 Type: Package
-Title: Bias-Aware Detection of Group-Specific Local Item Dependence
-Version: 0.3.1
+Title: Group-Aware Screening of Local Item Dependence in Factor Models
+Version: 0.4.2
 Authors@R: person("Fatih", "Ozkan", email = "fozkan@central.uh.edu",
     role = c("aut", "cre"))
-Description: Implements the centered bias-aware network psychometric pipeline
-    for detecting local item dependence with group-specific bias awareness:
+Description: Implements the centered group-aware network psychometric pipeline
+    for detecting local item dependence in factor-model residual networks:
     confirmatory factor residualization, signed centering of Yen residual
-    correlations, weighted topological overlap, within-group permutation
-    inference with Benjamini-Hochberg false discovery control, a qualified
-    reference set, a retention-constrained group-disparity penalty, signed
-    reversal diagnostics, designed-truth simulation, and stratified
-    full-pipeline bootstrap stability. Methods described in Ozkan (2026).
+    correlations, generalized baselines for correlated uniquenesses, matched wTO
+    and |Q3*| screening statistics, pooled and hybrid subgroup-max screening,
+    within-group permutation and across-respondent heterogeneity testing with
+    Benjamini-Hochberg adjustment (wTO deviation, Q3 deviation, signed Q3* range,
+    and sample-size-weighted Fisher-z contrast), independent split-sample
+    confirmation (with optional fixed split_indices) for post-selection
+    inference, partitioned edge reporting, signed reversal diagnostics,
+    designed-truth simulation, and person-level or whole-cluster bootstrap
+    stability tracking.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports: lavaan, Matrix, stats, utils
 Suggests: testthat (>= 3.0.0), qgraph
 URL: https://github.com/fatiihozkann/bias-awareLID
 BugReports: https://github.com/fatiihozkann/bias-awareLID/issues
-RoxygenNote: 7.3.0
+RoxygenNote: 7.3.3

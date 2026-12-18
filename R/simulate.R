@@ -5,9 +5,12 @@
 #' in one randomly chosen affected group only), following the design of the
 #' validation simulation in Ozkan (2026).
 #'
-#' @param N total sample size. @param p number of items.
-#' @param rho residual dependence strength. @param n_groups number of groups.
-#' @param loading factor loading: a scalar or a length-p vector (heterogeneous loadings). @param seed RNG seed.
+#' @param N total sample size.
+#' @param p number of items.
+#' @param rho residual dependence strength.
+#' @param n_groups number of groups.
+#' @param loading factor loading: a scalar or a length-p vector (heterogeneous loadings).
+#' @param seed RNG seed.
 #' @return list: \code{data}, \code{group}, \code{truth} (data frame of
 #'   planted pairs with class and affected group).
 #' @export
@@ -20,7 +23,7 @@ simulate_lid_data <- function(N = 500, p = 20, rho = .3, n_groups = 2,
   pairs <- split(perm[1:(2 * k_pairs)], rep(1:k_pairs, each = 2))
   pairs <- lapply(pairs, function(v) sort(as.integer(v)))
   n_gs <- floor(k_pairs / 2)
-  gs_idx <- if (n_gs > 0) sample(seq_len(k_pairs), n_gs) else integer(0)
+  gs_idx <- if (n_gs > 0) .safe_sample(seq_len(k_pairs), n_gs) else integer(0)
   affected <- sample.int(n_groups, 1)
   sizes <- rep(floor(N / n_groups), n_groups)
   sizes[1] <- sizes[1] + N - sum(sizes)

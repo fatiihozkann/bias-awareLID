@@ -1,0 +1,137 @@
+"variant","coding","correlation","parameter","n_pairs","pairs","note"
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.50, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.50, wTO>0.20",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.50, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.25, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.25, wTO>0.20",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.25, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.00, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.00, wTO>0.20",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","pearson","gamma=0.00, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.50, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.50, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.50, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.25, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.25, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.25, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.00, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.00, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","spearman","gamma=0.00, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.25, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.25, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.25, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.00, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.00, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","polychoric","gamma=0.00, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.25, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.25, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.25, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.00, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.00, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","raw","cor_auto","gamma=0.00, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.50, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.50, wTO>0.20",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.50, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.25, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.25, wTO>0.20",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.25, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.00, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.00, wTO>0.20",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","pearson","gamma=0.00, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.50, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.50, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.50, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.25, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.25, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.25, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.00, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.00, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","spearman","gamma=0.00, wTO>0.30",0,"",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.25, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.25, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.25, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.00, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.00, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","polychoric","gamma=0.00, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.25, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.25, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.25, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.00, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.00, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso)","reverse_coded","cor_auto","gamma=0.00, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (N=7569 full CC)","raw","pearson","gamma=0.50, wTO>0.25",3,"BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (N=7569 full CC)","raw","pearson","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (N=7569 full CC)","raw","polychoric","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (N=7569 full CC)","raw","polychoric","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (N=7569 full CC)","raw","cor_auto","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (N=7569 full CC)","raw","cor_auto","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","pearson","gamma=0.50, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","pearson","gamma=0.50, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","pearson","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","polychoric","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","polychoric","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","polychoric","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","cor_auto","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","cor_auto","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","raw","cor_auto","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","pearson","gamma=0.50, wTO>0.20",8,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19F--BSBM19G; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","pearson","gamma=0.50, wTO>0.25",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","pearson","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","polychoric","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","polychoric","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","polychoric","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","cor_auto","gamma=0.50, wTO>0.20",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","cor_auto","gamma=0.50, wTO>0.25",4,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",NA
+"uva_wto (EBICglasso threshold=TRUE)","reverse_coded","cor_auto","gamma=0.50, wTO>0.30",1,"BSBM19D--BSBM19F",NA
+"EGAnet::UVA (MBR)","raw","cor_auto","cut.off=0.20, reduce=FALSE",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I","max_wto=0.3003"
+"EGAnet::UVA (MBR)","raw","cor_auto","cut.off=0.25, reduce=FALSE",3,"BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I","max_wto=0.3003"
+"EGAnet::UVA (MBR)","raw","cor_auto","cut.off=0.30, reduce=FALSE",1,"BSBM19D--BSBM19F","max_wto=0.3003"
+"EGAnet::UVA (MBR)","raw","cor_auto","cut.off=0.20, reduce=TRUE",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E","n_reduced_cols=3"
+"EGAnet::UVA (MBR)","raw","cor_auto","cut.off=0.25, reduce=TRUE",3,"BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I","n_reduced_cols=6"
+"EGAnet::UVA (MBR)","raw","cor_auto","cut.off=0.30, reduce=TRUE",1,"BSBM19D--BSBM19F","n_reduced_cols=8"
+"EGAnet::UVA (MBR)","raw","pearson","cut.off=0.20, reduce=FALSE",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I","max_wto=0.2795"
+"EGAnet::UVA (MBR)","raw","pearson","cut.off=0.25, reduce=FALSE",1,"BSBM19D--BSBM19F","max_wto=0.2795"
+"EGAnet::UVA (MBR)","raw","pearson","cut.off=0.30, reduce=FALSE",0,"","max_wto=0.2795"
+"EGAnet::UVA (MBR)","raw","pearson","cut.off=0.20, reduce=TRUE",7,"BSBM19B--BSBM19C; BSBM19D--BSBM19A; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E","n_reduced_cols=4"
+"EGAnet::UVA (MBR)","raw","pearson","cut.off=0.25, reduce=TRUE",1,"BSBM19D--BSBM19F","n_reduced_cols=8"
+"EGAnet::UVA (MBR)","raw","pearson","cut.off=0.30, reduce=TRUE",0,"",""
+"EGAnet::UVA (MBR)","raw","spearman","cut.off=0.20, reduce=FALSE",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I","max_wto=0.2791"
+"EGAnet::UVA (MBR)","raw","spearman","cut.off=0.25, reduce=FALSE",1,"BSBM19D--BSBM19F","max_wto=0.2791"
+"EGAnet::UVA (MBR)","raw","spearman","cut.off=0.30, reduce=FALSE",0,"","max_wto=0.2791"
+"EGAnet::UVA (MBR)","raw","spearman","cut.off=0.20, reduce=TRUE",7,"BSBM19B--BSBM19C; BSBM19D--BSBM19A; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E","n_reduced_cols=4"
+"EGAnet::UVA (MBR)","raw","spearman","cut.off=0.25, reduce=TRUE",1,"BSBM19D--BSBM19F","n_reduced_cols=8"
+"EGAnet::UVA (MBR)","raw","spearman","cut.off=0.30, reduce=TRUE",0,"",""
+"EGAnet::UVA (MBR)","reverse_coded","cor_auto","cut.off=0.20, reduce=FALSE",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I","max_wto=0.3003"
+"EGAnet::UVA (MBR)","reverse_coded","cor_auto","cut.off=0.25, reduce=FALSE",3,"BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I","max_wto=0.3003"
+"EGAnet::UVA (MBR)","reverse_coded","cor_auto","cut.off=0.30, reduce=FALSE",1,"BSBM19D--BSBM19F","max_wto=0.3003"
+"EGAnet::UVA (MBR)","reverse_coded","cor_auto","cut.off=0.20, reduce=TRUE",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E","n_reduced_cols=3"
+"EGAnet::UVA (MBR)","reverse_coded","cor_auto","cut.off=0.25, reduce=TRUE",3,"BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I","n_reduced_cols=6"
+"EGAnet::UVA (MBR)","reverse_coded","cor_auto","cut.off=0.30, reduce=TRUE",1,"BSBM19D--BSBM19F","n_reduced_cols=8"
+"EGAnet::UVA (MBR)","reverse_coded","pearson","cut.off=0.20, reduce=FALSE",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I","max_wto=0.2795"
+"EGAnet::UVA (MBR)","reverse_coded","pearson","cut.off=0.25, reduce=FALSE",1,"BSBM19D--BSBM19F","max_wto=0.2795"
+"EGAnet::UVA (MBR)","reverse_coded","pearson","cut.off=0.30, reduce=FALSE",0,"","max_wto=0.2795"
+"EGAnet::UVA (MBR)","reverse_coded","pearson","cut.off=0.20, reduce=TRUE",7,"BSBM19B--BSBM19C; BSBM19D--BSBM19A; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E","n_reduced_cols=4"
+"EGAnet::UVA (MBR)","reverse_coded","pearson","cut.off=0.25, reduce=TRUE",1,"BSBM19D--BSBM19F","n_reduced_cols=8"
+"EGAnet::UVA (MBR)","reverse_coded","pearson","cut.off=0.30, reduce=TRUE",0,"",""
+"EGAnet::UVA (MBR)","reverse_coded","spearman","cut.off=0.20, reduce=FALSE",7,"BSBM19A--BSBM19D; BSBM19B--BSBM19C; BSBM19B--BSBM19H; BSBM19C--BSBM19H; BSBM19D--BSBM19F; BSBM19E--BSBM19I; BSBM19H--BSBM19I","max_wto=0.2791"
+"EGAnet::UVA (MBR)","reverse_coded","spearman","cut.off=0.25, reduce=FALSE",1,"BSBM19D--BSBM19F","max_wto=0.2791"
+"EGAnet::UVA (MBR)","reverse_coded","spearman","cut.off=0.30, reduce=FALSE",0,"","max_wto=0.2791"
+"EGAnet::UVA (MBR)","reverse_coded","spearman","cut.off=0.20, reduce=TRUE",7,"BSBM19B--BSBM19C; BSBM19D--BSBM19A; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E","n_reduced_cols=4"
+"EGAnet::UVA (MBR)","reverse_coded","spearman","cut.off=0.25, reduce=TRUE",1,"BSBM19D--BSBM19F","n_reduced_cols=8"
+"EGAnet::UVA (MBR)","reverse_coded","spearman","cut.off=0.30, reduce=TRUE",0,"",""
+"EGAnet::UVA (MBR, N=7569)","raw","cor_auto","cut.off=0.20, reduce=TRUE",9,"BSBM19A--BSBM19D; BSBM19A--BSBM19F; BSBM19A--BSBM19G; BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E",""
+"EGAnet::UVA (MBR, N=7569)","raw","cor_auto","cut.off=0.25, reduce=TRUE",3,"BSBM19B--BSBM19C; BSBM19D--BSBM19F; BSBM19H--BSBM19I",""
+"EGAnet::UVA (MBR, N=7569)","raw","pearson","cut.off=0.20, reduce=TRUE",7,"BSBM19B--BSBM19C; BSBM19D--BSBM19A; BSBM19D--BSBM19F; BSBM19H--BSBM19B; BSBM19H--BSBM19C; BSBM19H--BSBM19I; BSBM19I--BSBM19E",""
+"EGAnet::UVA (MBR, N=7569)","raw","pearson","cut.off=0.25, reduce=TRUE",2,"BSBM19D--BSBM19F; BSBM19H--BSBM19I",""

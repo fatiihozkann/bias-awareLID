@@ -1,33 +1,34 @@
 # biasawareLID
 
-Bias-aware detection of group-specific local item dependence (Ozkan, 2026).
-Centered residual correlations, weighted topological overlap, within-group
-permutation inference with BH-FDR control, a qualified reference set E0, a
-retention-constrained group-disparity penalty, and signed reversal diagnostics.
+**Group-Aware Screening of Local Item Dependence in Factor-Model Residual Networks**  
+Version 0.4.2
 
-## Version 0.2.0 (post-review engine)
-- `centering = "model"` (default): each residual correlation is centered by its model-implied
-  null baseline, cov2cor(Theta - Lambda(Lambda'Theta^-1 Lambda)^-1 Lambda'), so the null is exact
-  for any loading pattern (mean-centering is exact only for equal loadings).
-- `null = "parametric"`: reference distribution simulated from the fitted measurement model.
-- `heterogeneity_test = TRUE`: group-label permutation test of each qualified pair's disparity
-  P_ij with BH control; `$heterogeneity` lists P, p_het, and het_BH.
-- `simulate_lid_data(loading = <vector>)` plants heterogeneous loadings.
-- Attainability: with m pairs the BH cutoff .05/m must exceed 1/(B+1); use B >= 20,000 for 37-item scales.
+This repository hosts the `biasawareLID` R package and portable replication materials for *Detecting Group-Specific Local Item Dependence in Factor Models: Pooled and Hybrid Residual-Network Screening* (Ozkan & Morgan, 2026).
 
-## Install
+## Installation
+
 ```r
+# Install from GitHub
 remotes::install_github("fatiihozkann/bias-awareLID")
+
+# Or install locally from a cloned copy
+install.packages("path/to/bias-awareLID", repos = NULL, type = "source")
 ```
 
-## Quick start
-```r
-library(biasawareLID)
-sim <- simulate_lid_data(N = 500, p = 20, rho = .3, n_groups = 3)
-fit <- bias_aware_lid(sim$data, sim$group, B = 5000)   # 190 pairs: B must exceed 190/.05
-print(fit); summary(fit)
-boot <- lid_bootstrap(sim$data, sim$group, reps = 200)   # stability
+## Key Capabilities in Version 0.4.2
+
+- **Analytical CFA Residual Centering (`cfa_residualize()`, `model_baseline()`):** Computes pooled MLR/FIML Bartlett-score OLS residuals and centers residual correlations against $C^0 = \operatorname{cov2cor}\{\mathbf{\Theta} - \mathbf{\Lambda}(\mathbf{\Lambda}^\top \mathbf{\Theta}^{-1} \mathbf{\Lambda})^{-1} \mathbf{\Lambda}^\top\}$ (with `allow_correlated_theta = TRUE` support for correlated-uniqueness sensitivity models and baseline-relative parametric simulation under `null = "parametric"`).
+- **Matched Topological & Direct Screening (`group_aware_lid()`):** Supports `stat = "wTO"` (clique/testlet dependence) and `stat = "Q3"` ($|Q_3^*|$, isolated pairs) across `screen = "pooled"` and `screen = "hybrid"` (subgroup-max screening for minority-group and opposite-sign dependence).
+- **Decoupled Heterogeneity Contrasts:** `het_stat` offers `"wTO_dev"`, `"Q3_dev"`, `"Q3_signed_range"`, and `"Q3_weighted_z"` (inverse-variance weighted Fisher-$z$ contrast on raw subgroup residual correlations).
+- **Split-Sample Confirmatory Inference (`inference = "split_sample"`):** Stratified within-group splitting into discovery ($D$) and independent confirmation ($C$) samples eliminates post-selection heterogeneity false-positive inflation under `screen = "hybrid"`. When `inference = "in_sample"` and `screen = "hybrid"`, `het_exploratory = TRUE` flags results as exploratory screening.
+- **Bootstrap Stability (`lid_bootstrap()`):** Supports both person-level and cluster-level (`cluster = ...`) stratified resampling with `converged` and `post.check` admissibility tracking.
+
+## Replication & Verification
+
+Raw third-party educational assessment microdata (TIMSS 2019, PISA 2022, and restricted IMPACT data) are excluded from this repository. To install the bundled Version `0.4.2` package into an isolated library (`r_lib/`), run all `126` unit tests, and execute all `339` automated numerical verification checks against the archived simulation and empirical summary outputs:
+
+```bash
+Rscript --vanilla analysis/run_all.R --mode=verify
 ```
-For real data, pass your lavaan measurement model via `model=`.
-All defaults (B = 1000, q = .05, tau = .10, floor = .90, the beta grid) match
-the published pipeline; the seed makes every result exactly reproducible.
+
+See [`analysis/PROVENANCE.md`](analysis/PROVENANCE.md) for the script-to-output provenance matrix, external raw-data flags (`--raw-data-dir=...`, `--skip-impact`), and software environment details.

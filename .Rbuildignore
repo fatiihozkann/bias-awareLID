@@ -1,2 +1,7 @@
 ^analysis$
+^figures$
+^r_lib$
 ^\.Rbuildignore$
+^\.gitignore$
+^\.git$
+^\.github$
