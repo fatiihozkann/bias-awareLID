@@ -4,6 +4,7 @@ type: software
 title: "biasawareLID: Group-Aware Screening of Local Item Dependence in Factor Models"
 version: 0.4.2
 date-released: 2026-12-18
+doi: 10.5281/zenodo.25590569
 license: MIT
 repository-code: "https://github.com/fatiihozkann/bias-awareLID"
 authors:
