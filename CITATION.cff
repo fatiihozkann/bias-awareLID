@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or replication archive, please cite it as below."
+type: software
+title: "biasawareLID: Group-Aware Screening of Local Item Dependence in Factor Models"
+version: 0.4.2
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/fatiihozkann/bias-awareLID"
+authors:
+  - family-names: "Ozkan"
+    given-names: "Fatih"
+    orcid: "https://orcid.org/0000-0002-0762-1091"
+    affiliation: "University of Houston"
+keywords:
+  - psychometrics
+  - local item dependence
+  - network psychometrics
+  - confirmatory factor analysis
+  - R
