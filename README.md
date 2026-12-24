@@ -5,6 +5,10 @@ Version 0.4.2
 
 This repository hosts the `biasawareLID` R package and portable replication materials for *Detecting Group-Specific Local Item Dependence in Factor Models: Pooled and Hybrid Residual-Network Screening* (Ozkan & Morgan, 2026).
 
+[![Release](https://img.shields.io/github/v/release/fatiihozkann/bias-awareLID?style=flat-square)](https://github.com/fatiihozkann/bias-awareLID/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE.md)
+
+![Group-aware residual-network LID screening pipeline](figures/Fig1_pipeline.png)
+
 ## Installation
 
 ```r
