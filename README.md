@@ -5,7 +5,7 @@ Version 0.4.2
 
 This repository hosts the `biasawareLID` R package and portable replication materials for *Detecting Group-Specific Local Item Dependence in Factor Models: Pooled and Hybrid Residual-Network Screening* (Ozkan, 2026).
 
-[![R-CMD-check](https://github.com/fatiihozkann/bias-awareLID/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/fatiihozkann/bias-awareLID/actions/workflows/R-CMD-check.yaml) [![Release](https://img.shields.io/github/v/release/fatiihozkann/bias-awareLID?style=flat-square)](https://github.com/fatiihozkann/bias-awareLID/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE.md) [![R-universe](https://fatiihozkann.r-universe.dev/badges/biasawareLID)](https://fatiihozkann.r-universe.dev/biasawareLID)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25590569.svg)](https://doi.org/10.5281/zenodo.25590569) [![R-CMD-check](https://github.com/fatiihozkann/bias-awareLID/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/fatiihozkann/bias-awareLID/actions/workflows/R-CMD-check.yaml) [![Release](https://img.shields.io/github/v/release/fatiihozkann/bias-awareLID?style=flat-square)](https://github.com/fatiihozkann/bias-awareLID/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE.md) [![R-universe](https://fatiihozkann.r-universe.dev/badges/biasawareLID)](https://fatiihozkann.r-universe.dev/biasawareLID)
 
 ![Group-aware residual-network LID screening pipeline](figures/Fig1_pipeline.png)
 
